@@ -1,41 +1,50 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
+# Node modules
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Expo
+# Logs
+logs/
+*.log
+debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Expo / React Native
 .expo/
+.expo-shared/
 dist/
 web-build/
-expo-env.d.ts
+android/
+ios/
+build/
 
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
+# Env files
+.env
+.env.*
+*.env.local
 
-# Metro
-.metro-health-check*
+# Metro / Babel
+.cache/
+babel.config.js.tmp
 
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
 
-# macOS
-.DS_Store
-*.pem
+# Bundler / Packager artifacts
+*.pack
+*.map
 
-# local env files
-.env*.local
+# VSCode
+.vscode/
+.history/
 
-# typescript
-*.tsbuildinfo
+# Git
+.gitignore
 
-# generated native folders
-/ios
-/android

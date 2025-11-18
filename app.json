@@ -13,7 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs camera access to enable the flash when no movement is detected.",
+        "NSMicrophoneUsageDescription": "This app needs microphone permissions to play alarm sounds."
+      }
     },
     "android": {
       "adaptiveIcon": {
